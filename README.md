@@ -30,7 +30,7 @@ colorway, swatches).
   1px bar right under it (Taylor Stitch pattern). Products without an on-figure shot keep one image.
 - **Rack focus + fade up:** cards resolve into focus as they scroll into view, staggered across each
   row. Off with reduced motion.
-- **Review tools:** viewport switcher (Desktop / Tablet 820 × 1180 / Mobile 393 × 852), the
+- **Review tools:** viewport switcher (Desktop / Tablet 820 × 1180 / Mobile 360 × 800), the
   transitions tuner, and a temporary **Cards** panel (`cards-tuner.js`) that sets the category
   cards' count in view, height ratio, gap and label inset per viewport, with a live size readout and
   Copy CSS. All top right. `?clean=1` hides both. Settings are stored separately from the PLP
